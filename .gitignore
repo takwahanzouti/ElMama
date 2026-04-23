@@ -1,0 +1,8 @@
+*.class
+out/
+bin/
+.idea/
+.vscode/
+oracleJdk-26/
+.DS_Store
+Thumbs.db
